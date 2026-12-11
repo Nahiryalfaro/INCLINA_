@@ -1,0 +1,10 @@
+Board width: 90.00 mm, height: 90.00 mm
+Tracks F.Cu: 121 segments, 499 mm, widths [0.3, 0.6, 0.8] mm
+Vias: 0
+Pads: 104
+Drill NPTH 3.2 mm: 4
+Drill PTH 0.8 mm: 28
+Drill PTH 0.95 mm: 6
+Drill PTH 1 mm: 56
+Drill PTH 1.1 mm: 2
+Drill PTH 1.3 mm: 8

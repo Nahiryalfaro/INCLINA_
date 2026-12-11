@@ -1,0 +1,45 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-15T01:16:22+0000",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/bade58b4-1b18-5ed0-9d2a-256573170f3a",
+            "violations": [
+                {
+                    "comment": "AGND (pin 33) unido a GND a propósito: la hoja de datos de la Pico lo permite. En el símbolo de KiCad ambos pines son 'power output', por eso el ERC avisa.",
+                    "description": "Conflict problem between pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 3 [GND, Power output, Line]",
+                            "pos": {
+                                "x": 2.0955,
+                                "y": 1.3335
+                            },
+                            "uuid": "b3be4c7a-2301-577d-b73e-8e8aac181740"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 33 [AGND, Power output, Line]",
+                            "pos": {
+                                "x": 2.3241,
+                                "y": 1.2065
+                            },
+                            "uuid": "44d8b250-80b4-516a-aade-b8b39d0734b4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "INCLINA.kicad_sch"
+}
